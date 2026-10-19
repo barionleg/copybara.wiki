@@ -2,6 +2,9 @@
 
 [COPYBARA_SERVICE](https://github.com/barionleg/closs_ure-com_piler/wiki/COPYBARA_SERVICE)
 
+<img width="41" height="41" alt="image" src="https://github.com/user-attachments/assets/3aafa6e4-22a1-4f90-ab80-69b8c0a74a0a" />
+
+
 [Copybara on sourceforge](https://sourceforge.net/projects/copybara.mirror/) 
 
 Automated weekly test release snapshot from master branch.
